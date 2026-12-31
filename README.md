@@ -1,7 +1,7 @@
 ![header](https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:8A2BE2&height=230&section=header&text=Mahum%20Siddiqui&fontSize=65&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%2FML%20Enthusiast&descAlignY=60&descSize=24)
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron+Code&size=24&pause=1200&color=8A2BE2&center=true&vCenter=true&width=700&lines=AI%2FML+enthusiast;Turning+ideas+into+working+models;Deep+learning+%7C+NLP+%7C+Computer+vision;Building+safer+AI" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Pacifico+Code&size=24&pause=1200&color=8A2BE2&center=true&vCenter=true&width=700&lines=AI%2FML+enthusiast;Turning+ideas+into+working+models;Deep+learning+%7C+NLP+%7C+Computer+vision;Building+safer+AI" alt="typing animation" />
 </p>
 
 <p align="center">
